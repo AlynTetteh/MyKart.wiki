@@ -1,0 +1,1 @@
+We are building one of the first true personal shopper + grocery delivery apps in Ghana. Our app focuses on quality, convenience, and trust; not just delivery, but a shopping experience that feels personal and reliable.
