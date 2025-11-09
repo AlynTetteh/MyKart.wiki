@@ -166,14 +166,6 @@
 </li>
 </ul>
 <hr data-start="3628" data-end="3631">
-<h2 data-start="3633" data-end="3672">🏃 SPRINT 1 — Foundation (Weeks 1–3)</h2>
-<p data-start="3673" data-end="3747"><strong data-start="3673" data-end="3683">Goals:</strong> Establish landing page + auth + basic store dashboard skeleton.</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Feature | Key Tasks | Status
--- | -- | --
-Landing Page | Navigation, “Get Started,” purpose section | ☐
-Customer Sign Up / Login | Basic form + Firebase auth | ☐
-Store Dashboard v0 | Login, sidebar, order table layout | ☐
 
 </div></div>
 <hr data-start="5407" data-end="5410">
