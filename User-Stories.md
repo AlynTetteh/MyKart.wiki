@@ -165,7 +165,6 @@
 <strong data-start="3613" data-end="3622">Size:</strong> M</p>
 </li>
 </ul>
-<hr data-start="3628" data-end="3631">
 
 </div></div>
 <hr data-start="5407" data-end="5410">
